@@ -1,0 +1,42 @@
+name: Feature request
+description: Suggest a new feature or an improvement to an existing workflow.
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: input
+    id: product
+    attributes:
+      label: Product or area
+      placeholder: Product name, multiplayer tooling, editor tooling, automation, or other
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem to solve
+      description: What are you trying to do, and where does your current workflow fall short?
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Desired outcome
+      description: What would a successful improvement look like?
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Current workaround or alternatives
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context
+      description: Share only information you are permitted to make public.
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: Before submitting
+      options:
+        - label: I searched for similar requests and removed confidential information.
+          required: true

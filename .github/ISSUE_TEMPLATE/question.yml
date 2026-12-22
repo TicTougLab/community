@@ -1,0 +1,29 @@
+name: Support question
+description: Ask a public question about installation, usage or compatibility.
+title: "[Question]: "
+labels: ["question"]
+body:
+  - type: input
+    id: product
+    attributes:
+      label: Product and version
+    validations:
+      required: true
+  - type: textarea
+    id: question
+    attributes:
+      label: Your question
+      description: Describe what you want to achieve.
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Environment and what you have tried
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Public information
+      options:
+        - label: I have removed sensitive and confidential information.
+          required: true

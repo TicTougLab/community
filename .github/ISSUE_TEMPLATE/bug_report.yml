@@ -1,0 +1,58 @@
+name: Bug report
+description: Report a reproducible problem in a Tic Toug Lab product.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for the report. This issue is public.
+        For suspected security vulnerabilities, follow the security policy instead.
+        Remove credentials, private logs, personal information and proprietary code.
+  - type: input
+    id: product
+    attributes:
+      label: Product and version
+      placeholder: "Product name, version or build identifier"
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: Operating system, editor or engine version, and relevant configuration.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: Describe the smallest sequence that demonstrates the problem.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Supporting evidence
+      description: Optional sanitized logs, screenshots or a minimal example you may share.
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: Before submitting
+      options:
+        - label: I searched for existing reports.
+          required: true
+        - label: My report contains no credentials, confidential information or security vulnerability details.
+          required: true
